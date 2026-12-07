@@ -1,0 +1,13 @@
+.tl{display:grid;gap:14px}.tl h1{font-size:20px}.tl h2{font-size:16px;margin-top:10px}.tl>p{color:var(--muted)}
+.tl-controls,.tl-kpis{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:0}.tl-controls label,.tl-detail label{display:grid;gap:5px;font-size:12px;font-weight:600;color:var(--muted)}.tl-controls input,.tl-controls select{width:auto;min-width:120px;background:#fff}
+.tl button{border:0;border-radius:6px;padding:7px 12px;background:var(--hover);color:var(--text);font-weight:600}.tl button:hover{background:#dfe1e6}.tl button[aria-pressed=true]{background:var(--brand);color:#fff}
+.tl-kpis>div{flex:1;min-width:150px;background:#fff;border-radius:10px;padding:14px 16px;box-shadow:var(--shadow-card)}.tl-kpis small{color:var(--muted);font-weight:600}.tl-kpis h2{color:var(--brand);margin:2px 0 0;font-size:26px}
+.tl-scroll{overflow:auto;background:#fff;border-radius:10px;box-shadow:var(--shadow-card);padding:8px}
+.tl-gantt{display:grid;grid-template-columns:220px repeat(12,minmax(45px,1fr));min-width:800px;gap:3px;align-items:center}.tl-gantt>b{font-size:11px;text-transform:uppercase;color:var(--muted);padding:6px}
+.tl-row{display:contents}.tl-row>div{min-height:30px;background:var(--bg);border-radius:3px}.tl-row>button{text-align:left;background:none;padding:6px}.tl-row>button:hover{background:var(--hover)}.tl-row small{display:block;color:var(--muted);font-weight:400}
+.tl-row .tl-bar{background:#2684ff;color:#fff;text-align:center;border-radius:4px;font-weight:700}.tl-row .done{background:#36b37e}.tl-row .late{background:#de350b}
+.tl table{width:100%;border-collapse:collapse;background:#fff}.tl td,.tl th{padding:10px 12px;border-bottom:1px solid var(--border);text-align:left}.tl th{font-size:11px;text-transform:uppercase;color:var(--muted);background:#fafbfc}
+.tl-meter{height:8px;background:var(--brand);border-radius:4px;margin-bottom:3px}
+.tl-calendar{display:grid;grid-template-columns:repeat(7,minmax(95px,1fr));gap:4px;overflow:auto}.tl-calendar>b{font-size:11px;color:var(--muted);text-transform:uppercase}.tl-calendar>div{min-height:95px;background:#fff;border-radius:6px;padding:6px;box-shadow:var(--shadow-card)}
+.tl-calendar button{display:block;font-size:11px;width:100%;margin-top:4px;text-align:left;padding:3px 5px;background:#deebff;color:#0747a6}
+.tl-detail{background:#fff;border-radius:10px;box-shadow:var(--shadow-card);padding:16px}.tl-detail form{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
